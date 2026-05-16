@@ -44,21 +44,21 @@ export function BookingForm() {
 
   return (
     <div className="relative">
-      <div className="absolute -inset-1 bg-gradient-teal opacity-30 blur-2xl rounded-3xl" />
+      <div className="absolute -inset-1 bg-primary opacity-20 blur-2xl rounded-3xl" />
       <motion.form
         onSubmit={handleSubmit}
-        className="relative glass rounded-3xl p-6 sm:p-8 shadow-glass"
+        className="relative bg-white rounded-3xl p-6 sm:p-8 shadow-elevated border border-border"
       >
         <div className="mb-5">
-          <h3 className="font-display text-xl sm:text-2xl font-bold text-white">
+          <h3 className="font-display text-xl sm:text-2xl font-bold text-foreground">
             Book your ride
           </h3>
-          <p className="text-sm text-white/70 mt-1">
+          <p className="text-sm text-foreground/70 mt-1">
             Get instant confirmation on WhatsApp
           </p>
         </div>
 
-        <div className="inline-flex p-1 rounded-xl bg-white/10 border border-white/15 mb-5 w-full">
+        <div className="inline-flex p-1 rounded-xl bg-muted border border-border mb-5 w-full">
           {[
             { v: "oneway", label: "One Way" },
             { v: "roundtrip", label: "Round Trip" },
@@ -69,8 +69,8 @@ export function BookingForm() {
               onClick={() => setTripType(opt.v as "oneway" | "roundtrip")}
               className={`flex-1 px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                 tripType === opt.v
-                  ? "bg-gradient-cta text-cta-foreground shadow-glow"
-                  : "text-white/80 hover:text-white"
+                  ? "bg-white text-foreground shadow-sm"
+                  : "text-foreground/70 hover:text-foreground"
               }`}
             >
               {opt.label}
@@ -123,7 +123,7 @@ export function BookingForm() {
           )}
         </Button>
 
-        <p className="text-[11px] text-white/60 mt-3 text-center">
+        <p className="text-[11px] text-foreground/60 mt-3 text-center">
           No advance payment · Free cancellation
         </p>
       </motion.form>
@@ -144,7 +144,7 @@ function Field({
 }) {
   return (
     <div className="group relative">
-      <div className="absolute left-3.5 top-1/2 -translate-y-1/2 text-teal pointer-events-none">
+      <div className="absolute left-3.5 top-1/2 -translate-y-1/2 text-primary pointer-events-none">
         {icon}
       </div>
       <input
@@ -153,7 +153,7 @@ function Field({
         value={props.value}
         onChange={(e) => props.onChange(e.target.value)}
         maxLength={props.maxLength}
-        className="w-full h-12 pl-10 pr-4 rounded-xl bg-white/10 border border-white/15 text-white placeholder:text-white/50 text-sm focus:outline-none focus:bg-white/15 focus:border-teal focus:ring-2 focus:ring-teal/30 transition-all"
+        className="w-full h-12 pl-10 pr-4 rounded-xl bg-background border border-border text-foreground placeholder:text-muted-foreground text-sm focus:outline-none focus:bg-white focus:border-primary focus:ring-2 focus:ring-primary/30 transition-all"
       />
     </div>
   );

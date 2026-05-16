@@ -59,14 +59,14 @@ export function Pricing() {
                   /km one-way
                 </span>
               </div>
-              <div className={`mt-1 text-sm ${p.popular ? "text-teal" : "text-teal"}`}>
+              <div className={`mt-1 text-sm ${p.popular ? "text-white/90" : "text-primary"}`}>
                 ₹{p.round}/km round-trip
               </div>
 
               <ul className="mt-6 space-y-2.5">
                 {p.perks.map((perk) => (
                   <li key={perk} className="flex items-center gap-2.5 text-sm">
-                    <Check className={`h-4 w-4 shrink-0 ${p.popular ? "text-teal" : "text-teal"}`} />
+                    <Check className={`h-4 w-4 shrink-0 ${p.popular ? "text-white" : "text-primary"}`} />
                     <span className={p.popular ? "text-white/90" : "text-foreground/80"}>{perk}</span>
                   </li>
                 ))}
@@ -74,8 +74,8 @@ export function Pricing() {
 
               <Button
                 asChild
-                variant={p.popular ? "cta" : "default"}
-                className="w-full mt-7"
+                variant={p.popular ? "secondary" : "default"}
+                className={`w-full mt-7 ${p.popular ? "text-primary hover:text-primary font-bold shadow-md" : ""}`}
               >
                 <a href="#book">Book {p.name}</a>
               </Button>

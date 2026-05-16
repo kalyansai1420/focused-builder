@@ -57,36 +57,36 @@
   --surface: oklch(0.98 0.005 240);
 
   /* Semantic */
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.18 0.04 255);
+  --background: oklch(0.99 0.005 240);
+  --foreground: oklch(0.2 0.05 258);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.18 0.04 255);
+  --card-foreground: oklch(0.2 0.05 258);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.18 0.04 255);
-  --primary: oklch(0.24 0.05 258);
+  --popover-foreground: oklch(0.2 0.05 258);
+  --primary: oklch(0.7 0.18 45); /* Orange */
   --primary-foreground: oklch(0.99 0 0);
   --secondary: oklch(0.96 0.01 240);
-  --secondary-foreground: oklch(0.24 0.05 258);
+  --secondary-foreground: oklch(0.2 0.05 258);
   --muted: oklch(0.96 0.01 240);
-  --muted-foreground: oklch(0.5 0.02 257);
-  --accent: oklch(0.92 0.04 195);
-  --accent-foreground: oklch(0.24 0.05 258);
+  --muted-foreground: oklch(0.5 0.03 258);
+  --accent: oklch(0.95 0.05 45); /* Soft Orange */
+  --accent-foreground: oklch(0.7 0.18 45);
   --destructive: oklch(0.6 0.22 27);
   --destructive-foreground: oklch(0.99 0 0);
-  --border: oklch(0.92 0.01 250);
-  --input: oklch(0.94 0.01 250);
-  --ring: oklch(0.72 0.13 195);
+  --border: oklch(0.9 0.02 258);
+  --input: oklch(0.9 0.02 258);
+  --ring: oklch(0.7 0.18 45); /* Orange */
 
   /* Gradients & shadows */
-  --gradient-hero: linear-gradient(135deg, oklch(0.18 0.04 255 / 0.95) 0%, oklch(0.24 0.05 258 / 0.7) 50%, oklch(0.18 0.04 255 / 0.4) 100%);
-  --gradient-cta: linear-gradient(135deg, oklch(0.72 0.18 50), oklch(0.65 0.2 35));
-  --gradient-brand: linear-gradient(135deg, oklch(0.24 0.05 258), oklch(0.32 0.08 240));
-  --gradient-teal: linear-gradient(135deg, oklch(0.72 0.13 195), oklch(0.6 0.14 220));
+  --gradient-hero: linear-gradient(135deg, oklch(1 0 0 / 0.95) 0%, oklch(0.98 0.01 45 / 0.7) 50%, oklch(1 0 0 / 0.4) 100%);
+  --gradient-cta: linear-gradient(135deg, oklch(0.7 0.18 45), oklch(0.6 0.18 35));
+  --gradient-brand: linear-gradient(135deg, oklch(0.7 0.18 45), oklch(0.65 0.2 45));
+  --gradient-teal: linear-gradient(135deg, oklch(0.95 0.05 45), oklch(0.9 0.08 45)); /* Now orange soft */
 
-  --shadow-soft: 0 4px 20px -8px oklch(0.18 0.04 255 / 0.15);
-  --shadow-elevated: 0 20px 60px -20px oklch(0.18 0.04 255 / 0.25);
-  --shadow-glow: 0 0 40px -8px oklch(0.72 0.18 50 / 0.4);
-  --shadow-glass: 0 8px 32px -4px oklch(0.18 0.04 255 / 0.35);
+  --shadow-soft: 0 4px 20px -8px oklch(0.2 0.05 258 / 0.08);
+  --shadow-elevated: 0 20px 60px -20px oklch(0.2 0.05 258 / 0.12);
+  --shadow-glow: 0 0 40px -8px oklch(0.7 0.18 45 / 0.3);
+  --shadow-glass: 0 8px 32px -4px oklch(0.2 0.05 258 / 0.05);
 }
 
 @layer base {

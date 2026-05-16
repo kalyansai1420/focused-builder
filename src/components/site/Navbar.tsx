@@ -30,7 +30,7 @@ export function Navbar() {
       transition={{ duration: 0.5, ease: "easeOut" }}
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-navy-deep/80 backdrop-blur-xl border-b border-white/5"
+          ? "bg-white/90 backdrop-blur-xl border-b border-border shadow-sm"
           : "bg-transparent"
       }`}
     >
@@ -41,8 +41,8 @@ export function Navbar() {
               <span className="text-cta-foreground font-display font-bold text-sm">R</span>
             </div>
             <div className="flex flex-col leading-none">
-              <span className="font-display font-bold text-white text-base sm:text-lg tracking-tight">RGK</span>
-              <span className="text-[10px] uppercase tracking-[0.2em] text-teal">Taxi Booking</span>
+              <span className="font-display font-bold text-foreground text-base sm:text-lg tracking-tight">RGK</span>
+              <span className="text-[10px] uppercase tracking-[0.2em] text-primary">Taxi Booking</span>
             </div>
           </a>
 
@@ -51,7 +51,7 @@ export function Navbar() {
               <a
                 key={l.href}
                 href={l.href}
-                className="px-4 py-2 text-sm font-medium text-white/80 hover:text-white rounded-lg hover:bg-white/5 transition-colors"
+                className="px-4 py-2 text-sm font-medium text-foreground/80 hover:text-primary rounded-lg hover:bg-black/5 transition-colors"
               >
                 {l.label}
               </a>
@@ -61,7 +61,7 @@ export function Navbar() {
           <div className="hidden md:flex items-center gap-3">
             <a
               href="tel:+919629416261"
-              className="hidden lg:inline-flex items-center gap-2 text-sm font-medium text-white/90 hover:text-teal transition-colors"
+              className="hidden lg:inline-flex items-center gap-2 text-sm font-medium text-foreground/90 hover:text-primary transition-colors"
             >
               <Phone className="h-4 w-4" />
               +91 96294 16261
@@ -73,7 +73,7 @@ export function Navbar() {
 
           <button
             onClick={() => setOpen((v) => !v)}
-            className="lg:hidden inline-flex items-center justify-center h-10 w-10 rounded-lg text-white hover:bg-white/10 transition-colors"
+            className="lg:hidden inline-flex items-center justify-center h-10 w-10 rounded-lg text-foreground hover:bg-black/5 transition-colors"
             aria-label="Toggle menu"
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -88,7 +88,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25 }}
-            className="lg:hidden overflow-hidden bg-navy-deep/95 backdrop-blur-xl border-t border-white/5"
+            className="lg:hidden overflow-hidden bg-white/95 backdrop-blur-xl border-t border-border shadow-lg"
           >
             <div className="px-4 py-4 space-y-1">
               {links.map((l) => (
@@ -96,13 +96,13 @@ export function Navbar() {
                   key={l.href}
                   href={l.href}
                   onClick={() => setOpen(false)}
-                  className="block px-4 py-3 text-white/85 rounded-lg hover:bg-white/5 transition"
+                  className="block px-4 py-3 text-foreground/85 rounded-lg hover:bg-black/5 transition"
                 >
                   {l.label}
                 </a>
               ))}
               <div className="pt-2 grid grid-cols-2 gap-2">
-                <Button asChild variant="outline-light" size="sm">
+                <Button asChild variant="outline" size="sm">
                   <a href="tel:+919629416261">
                     <Phone className="h-4 w-4 mr-1.5" />
                     Call

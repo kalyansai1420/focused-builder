@@ -11,20 +11,20 @@ export function CtaBanner() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="relative overflow-hidden rounded-3xl bg-gradient-brand p-8 sm:p-14 lg:p-20 text-center"
+          className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-primary/10 to-primary/5 border border-primary/10 p-8 sm:p-14 lg:p-20 text-center"
         >
-          <div className="absolute -top-24 -right-24 w-80 h-80 bg-cta/30 rounded-full blur-3xl" />
-          <div className="absolute -bottom-24 -left-24 w-80 h-80 bg-teal/30 rounded-full blur-3xl" />
+          <div className="absolute -top-24 -right-24 w-80 h-80 bg-primary/20 rounded-full blur-3xl" />
+          <div className="absolute -bottom-24 -left-24 w-80 h-80 bg-primary/10 rounded-full blur-3xl" />
 
           <div className="relative">
-            <div className="inline-block px-3 py-1 rounded-full bg-white/10 text-teal text-xs font-semibold uppercase tracking-wider">
+            <div className="inline-block px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold uppercase tracking-wider border border-primary/20">
               Get started
             </div>
-            <h2 className="mt-5 font-display text-3xl sm:text-4xl lg:text-6xl font-bold text-white tracking-tight">
+            <h2 className="mt-5 font-display text-3xl sm:text-4xl lg:text-6xl font-bold text-foreground tracking-tight">
               Ready for your<br className="sm:hidden" />{" "}
-              <span className="text-gradient-cta">next journey?</span>
+              <span className="text-primary">next journey?</span>
             </h2>
-            <p className="mt-5 text-base sm:text-lg text-white/70 max-w-2xl mx-auto">
+            <p className="mt-5 text-base sm:text-lg text-foreground/70 max-w-2xl mx-auto">
               Book reliable, affordable one-way taxi services today. Instant
               confirmation, no advance payment.
             </p>
@@ -35,7 +35,7 @@ export function CtaBanner() {
                   <ArrowRight className="h-5 w-5" />
                 </a>
               </Button>
-              <Button asChild variant="outline-light" size="xl">
+              <Button asChild variant="outline" size="xl">
                 <a href="tel:+919629416261">
                   <Phone className="h-5 w-5" />
                   +91 96294 16261

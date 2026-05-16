@@ -6,18 +6,18 @@ import heroImg from "@/assets/hero-highway.jpg";
 
 export function Hero() {
   return (
-    <section id="home" className="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden">
+    <section id="home" className="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden bg-background">
       <div className="absolute inset-0 -z-10">
+        <div className="absolute inset-0 bg-gradient-to-br from-orange-50 via-white to-orange-50/50 opacity-90" />
         <img
           src={heroImg}
-          alt=""
+          alt="Premium Taxi"
           width={1920}
           height={1080}
           fetchPriority="high"
-          className="h-full w-full object-cover"
+          className="h-full w-full object-cover opacity-10"
         />
         <div className="absolute inset-0 bg-gradient-hero" />
-        <div className="absolute inset-0 bg-navy-deep/40" />
       </div>
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full">
@@ -26,12 +26,12 @@ export function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: "easeOut" }}
-            className="text-white"
+            className="text-foreground"
           >
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass text-xs sm:text-sm text-white/90 mb-6">
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-primary/20 bg-primary/5 text-xs sm:text-sm text-foreground/90 mb-6 shadow-sm">
               <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-teal" />
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
               </span>
               24/7 Available · Tamil Nadu & Bengaluru
             </div>
@@ -43,7 +43,7 @@ export function Hero() {
               across Tamil Nadu & Bengaluru
             </h1>
 
-            <p className="mt-6 text-base sm:text-lg text-white/75 max-w-xl leading-relaxed">
+            <p className="mt-6 text-base sm:text-lg text-foreground/80 max-w-xl leading-relaxed">
               Travel comfortably with professional drivers, transparent pricing,
               and zero return-fare charges. Book your intercity ride in seconds.
             </p>
@@ -55,7 +55,7 @@ export function Hero() {
                   <ArrowRight className="h-5 w-5" />
                 </a>
               </Button>
-              <Button asChild variant="outline-light" size="xl">
+              <Button asChild variant="outline" size="xl">
                 <a href="tel:+919629416261">
                   <Phone className="h-5 w-5" />
                   Call Now
@@ -70,10 +70,10 @@ export function Hero() {
                 { icon: MapPin, label: "20+", sub: "Cities covered" },
               ].map((s) => (
                 <div key={s.label} className="flex items-start gap-2.5">
-                  <s.icon className="h-5 w-5 text-teal mt-0.5 shrink-0" />
+                  <s.icon className="h-5 w-5 text-primary mt-0.5 shrink-0" />
                   <div>
-                    <div className="font-semibold text-white text-sm sm:text-base">{s.label}</div>
-                    <div className="text-xs text-white/60">{s.sub}</div>
+                    <div className="font-semibold text-foreground text-sm sm:text-base">{s.label}</div>
+                    <div className="text-xs text-foreground/70">{s.sub}</div>
                   </div>
                 </div>
               ))}

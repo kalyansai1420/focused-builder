@@ -31,7 +31,7 @@ export function Services() {
               transition={{ duration: 0.4, delay: i * 0.08 }}
               className="group relative rounded-2xl bg-card border border-border p-6 hover:shadow-elevated hover:-translate-y-1 transition-all duration-300"
             >
-              <div className="h-12 w-12 rounded-xl bg-gradient-teal grid place-items-center shadow-soft group-hover:scale-110 transition-transform">
+              <div className="h-12 w-12 rounded-xl bg-primary grid place-items-center shadow-soft group-hover:scale-110 transition-transform">
                 <f.icon className="h-5 w-5 text-white" />
               </div>
               <h3 className="mt-5 font-display text-lg font-bold text-foreground">{f.title}</h3>

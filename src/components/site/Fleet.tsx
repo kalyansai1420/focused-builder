@@ -69,7 +69,7 @@ export function Fleet() {
                 </div>
               )}
 
-              <div className="relative aspect-[16/10] bg-gradient-to-br from-teal-soft to-secondary overflow-hidden">
+              <div className="relative aspect-[16/10] bg-gradient-to-br from-primary/5 to-secondary overflow-hidden">
                 <img
                   src={v.img}
                   alt={`${v.name} taxi`}
@@ -97,11 +97,11 @@ export function Fleet() {
 
                 <div className="mt-4 flex items-center gap-4 text-sm text-muted-foreground">
                   <span className="inline-flex items-center gap-1.5">
-                    <Users className="h-4 w-4 text-teal" />
+                    <Users className="h-4 w-4 text-primary" />
                     {v.seats} seats
                   </span>
                   <span className="inline-flex items-center gap-1.5">
-                    <Briefcase className="h-4 w-4 text-teal" />
+                    <Briefcase className="h-4 w-4 text-primary" />
                     {v.bags} bags
                   </span>
                 </div>
@@ -109,7 +109,7 @@ export function Fleet() {
                 <ul className="mt-4 space-y-1.5">
                   {v.features.map((f) => (
                     <li key={f} className="flex items-center gap-2 text-sm text-foreground/80">
-                      <Check className="h-4 w-4 text-teal shrink-0" />
+                      <Check className="h-4 w-4 text-primary shrink-0" />
                       {f}
                     </li>
                   ))}
@@ -132,7 +132,7 @@ export function Fleet() {
 
 function PriceBlock({ label, value, accent }: { label: string; value: number; accent?: boolean }) {
   return (
-    <div className={`rounded-xl p-3 ${accent ? "bg-teal-soft" : "bg-secondary"}`}>
+    <div className={`rounded-xl p-3 ${accent ? "bg-primary/10" : "bg-secondary"}`}>
       <div className="text-[11px] uppercase tracking-wider text-muted-foreground font-medium">
         {label}
       </div>
@@ -163,7 +163,7 @@ export function SectionHeader({
       transition={{ duration: 0.5 }}
       className="max-w-2xl mx-auto text-center"
     >
-      <div className={`inline-block px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider ${light ? "bg-white/10 text-teal" : "bg-teal-soft text-navy"}`}>
+      <div className={`inline-block px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider ${light ? "bg-white/10 text-white" : "bg-primary/10 text-primary"}`}>
         {eyebrow}
       </div>
       <h2 className={`mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight ${light ? "text-white" : "text-foreground"}`}>

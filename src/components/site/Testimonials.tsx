@@ -45,16 +45,15 @@ export function Testimonials() {
   const r = reviews[i];
 
   return (
-    <section className="py-20 sm:py-28 bg-gradient-brand relative overflow-hidden">
-      <div className="absolute top-0 left-1/4 w-96 h-96 bg-teal/20 rounded-full blur-3xl" />
-      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-cta/10 rounded-full blur-3xl" />
+    <section className="py-20 sm:py-28 bg-background relative overflow-hidden">
+      <div className="absolute top-0 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
 
       <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           eyebrow="Reviews"
           title="Trusted by thousands of travelers"
           subtitle="Real stories from people who chose RGK for their journeys."
-          light
         />
 
         <div className="mt-14 relative">
@@ -65,9 +64,9 @@ export function Testimonials() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -20 }}
               transition={{ duration: 0.4 }}
-              className="glass rounded-3xl p-8 sm:p-12 shadow-glass relative"
+              className="bg-white rounded-3xl p-8 sm:p-12 shadow-elevated border border-border relative"
             >
-              <Quote className="absolute top-6 right-6 h-12 w-12 text-teal/30" />
+              <Quote className="absolute top-6 right-6 h-12 w-12 text-primary/10" />
 
               <div className="flex gap-0.5">
                 {Array.from({ length: r.rating }).map((_, k) => (
@@ -75,17 +74,17 @@ export function Testimonials() {
                 ))}
               </div>
 
-              <p className="mt-5 font-display text-xl sm:text-2xl text-white leading-relaxed">
+              <p className="mt-5 font-display text-xl sm:text-2xl text-foreground leading-relaxed">
                 "{r.text}"
               </p>
 
               <div className="mt-7 flex items-center gap-4">
-                <div className="h-12 w-12 rounded-full bg-gradient-cta grid place-items-center text-cta-foreground font-display font-bold text-lg shadow-glow">
+                <div className="h-12 w-12 rounded-full bg-primary/10 grid place-items-center text-primary font-display font-bold text-lg">
                   {r.initial}
                 </div>
                 <div>
-                  <div className="font-semibold text-white">{r.name}</div>
-                  <div className="text-sm text-teal">{r.route}</div>
+                  <div className="font-semibold text-foreground">{r.name}</div>
+                  <div className="text-sm text-primary">{r.route}</div>
                 </div>
               </div>
             </motion.div>
@@ -94,7 +93,7 @@ export function Testimonials() {
           <div className="mt-6 flex items-center justify-center gap-4">
             <button
               onClick={() => setI((v) => (v - 1 + reviews.length) % reviews.length)}
-              className="h-10 w-10 rounded-full glass grid place-items-center text-white hover:bg-white/15 transition"
+              className="h-10 w-10 rounded-full bg-white border border-border grid place-items-center text-foreground hover:bg-primary/5 transition"
               aria-label="Previous review"
             >
               <ChevronLeft className="h-4 w-4" />
@@ -106,14 +105,14 @@ export function Testimonials() {
                   onClick={() => setI(k)}
                   aria-label={`Review ${k + 1}`}
                   className={`h-1.5 rounded-full transition-all ${
-                    k === i ? "w-8 bg-teal" : "w-1.5 bg-white/30"
+                    k === i ? "w-8 bg-primary" : "w-1.5 bg-primary/20"
                   }`}
                 />
               ))}
             </div>
             <button
               onClick={() => setI((v) => (v + 1) % reviews.length)}
-              className="h-10 w-10 rounded-full glass grid place-items-center text-white hover:bg-white/15 transition"
+              className="h-10 w-10 rounded-full bg-white border border-border grid place-items-center text-foreground hover:bg-primary/5 transition"
               aria-label="Next review"
             >
               <ChevronRight className="h-4 w-4" />
