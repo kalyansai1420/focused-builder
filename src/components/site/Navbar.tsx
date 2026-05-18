@@ -28,22 +28,15 @@ export function Navbar() {
       initial={{ y: -30, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.5, ease: "easeOut" }}
-      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-white/90 backdrop-blur-xl border-b border-border shadow-sm"
-          : "bg-transparent"
-      }`}
+      className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled
+        ? "bg-white/90 backdrop-blur-xl border-b border-border shadow-sm"
+        : "bg-transparent"
+        }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 sm:h-20 items-center justify-between">
           <a href="#home" className="flex items-center gap-2 group">
-            <div className="relative h-9 w-9 rounded-xl bg-gradient-cta grid place-items-center shadow-glow">
-              <span className="text-cta-foreground font-display font-bold text-sm">R</span>
-            </div>
-            <div className="flex flex-col leading-none">
-              <span className="font-display font-bold text-foreground text-base sm:text-lg tracking-tight">RGK</span>
-              <span className="text-[10px] uppercase tracking-[0.2em] text-primary">Taxi Booking</span>
-            </div>
+            <img src="/logo.png" alt="RGK Taxi Booking" className="h-16 sm:h-20 w-auto object-contain" />
           </a>
 
           <nav className="hidden lg:flex items-center gap-1">
@@ -60,11 +53,18 @@ export function Navbar() {
 
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="tel:+919629416261"
+              href="tel:+919150367556"
               className="hidden lg:inline-flex items-center gap-2 text-sm font-medium text-foreground/90 hover:text-primary transition-colors"
             >
               <Phone className="h-4 w-4" />
-              +91 96294 16261
+              +91 91503 67556
+            </a>
+            <a
+              href="tel:+919578606586"
+              className="hidden lg:inline-flex items-center gap-2 text-sm font-medium text-foreground/90 hover:text-primary transition-colors"
+            >
+              <Phone className="h-4 w-4" />
+              +91 95786 06586
             </a>
             <Button asChild variant="cta" size="sm">
               <a href="#book">Book Ride</a>
@@ -103,7 +103,7 @@ export function Navbar() {
               ))}
               <div className="pt-2 grid grid-cols-2 gap-2">
                 <Button asChild variant="outline" size="sm">
-                  <a href="tel:+919629416261">
+                  <a href="tel:+919150367556">
                     <Phone className="h-4 w-4 mr-1.5" />
                     Call
                   </a>

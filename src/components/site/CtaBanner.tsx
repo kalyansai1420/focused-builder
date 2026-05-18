@@ -36,9 +36,15 @@ export function CtaBanner() {
                 </a>
               </Button>
               <Button asChild variant="outline" size="xl">
-                <a href="tel:+919629416261">
+                <a href="tel:+919150367556">
                   <Phone className="h-5 w-5" />
-                  +91 96294 16261
+                  +91 91503 67556
+                </a>
+              </Button>
+              <Button asChild variant="outline" size="xl">
+                <a href="tel:+919578606586">
+                  <Phone className="h-5 w-5" />
+                  +91 95786 06586
                 </a>
               </Button>
             </div>

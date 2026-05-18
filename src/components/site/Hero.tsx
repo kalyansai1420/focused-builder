@@ -50,13 +50,7 @@ export function Hero() {
 
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild variant="cta" size="xl">
-                <a href="#book">
-                  Book Your Ride
-                  <ArrowRight className="h-5 w-5" />
-                </a>
-              </Button>
-              <Button asChild variant="outline" size="xl">
-                <a href="tel:+919629416261">
+                <a href="tel:+919150367556">
                   <Phone className="h-5 w-5" />
                   Call Now
                 </a>

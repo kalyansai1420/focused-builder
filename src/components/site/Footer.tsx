@@ -39,13 +39,7 @@ export function Footer() {
         <div className="grid lg:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10 pb-12 border-b border-border">
           <div>
             <a href="#home" className="flex items-center gap-2">
-              <div className="h-10 w-10 rounded-xl bg-gradient-cta grid place-items-center shadow-glow">
-                <span className="text-cta-foreground font-display font-bold">R</span>
-              </div>
-              <div className="flex flex-col leading-none">
-                <span className="font-display font-bold text-lg">RGK</span>
-                <span className="text-[10px] uppercase tracking-[0.2em] text-primary">Taxi Booking</span>
-              </div>
+              <img src="/logo.png" alt="RGK Taxi Booking" className="h-24 sm:h-28 w-auto object-contain" />
             </a>
             <p className="mt-5 text-sm text-muted-foreground leading-relaxed max-w-sm">
               Affordable and reliable one-way taxi services across Tamil Nadu &
@@ -53,13 +47,17 @@ export function Footer() {
             </p>
 
             <div className="mt-6 space-y-2.5">
-              <a href="tel:+919629416261" className="flex items-center gap-2.5 text-sm text-foreground/80 hover:text-primary transition">
+              <a href="tel:+919150367556" className="flex items-center gap-2.5 text-sm text-foreground/80 hover:text-primary transition">
                 <Phone className="h-4 w-4 text-primary" />
-                +91 96294 16261
+                +91 91503 67556
               </a>
-              <a href="mailto:rgktaxibooking@gmail.com" className="flex items-center gap-2.5 text-sm text-foreground/80 hover:text-primary transition">
+              <a href="tel:+919578606586" className="flex items-center gap-2.5 text-sm text-foreground/80 hover:text-primary transition">
+                <Phone className="h-4 w-4 text-primary" />
+                +91 95786 06586
+              </a>
+              <a href="mailto:vasu915036@gmail.com" className="flex items-center gap-2.5 text-sm text-foreground/80 hover:text-primary transition">
                 <Mail className="h-4 w-4 text-primary" />
-                rgktaxibooking@gmail.com
+                Vasu915036@gmail.com
               </a>
               <div className="flex items-center gap-2.5 text-sm text-foreground/80">
                 <MapPin className="h-4 w-4 text-primary" />
