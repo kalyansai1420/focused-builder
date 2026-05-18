@@ -25,13 +25,7 @@ const reviews = [
     text: "I've used RGK three times now. Reliable every single time. No surprise charges, no waiting. This is how taxi services should be.",
     initial: "A",
   },
-  {
-    name: "Vikram Iyer",
-    route: "Bengaluru → Trichy",
-    rating: 5,
-    text: "Last-minute booking at 11pm and they confirmed in two minutes. The Innova was comfortable for the overnight ride. Highly recommend.",
-    initial: "V",
-  },
+  
 ];
 
 export function Testimonials() {
